@@ -13,7 +13,7 @@ Welcome to my GitHub! I'm a Mathematics student at the University of Waterloo wh
 
 ## Currently working on
 
-- **Deal or No Deal FC:** I'm building a football version of Deal or No Deal for game nights, played on one laptop. Two to five players build a starting XI over 11 rounds: each round hides 10 real footballers, rated by EA FC, in briefcases, and you open cases, take the banker's offers or say No Deal. A spinning wheel decides who picks the formation for everyone, and there are four modes: All Stars, Champions League, Premier League and Legends. It has a 3D studio, sound effects synthesised in the browser, keyboard controls, and a phone remote: scan a QR code and your phone becomes the dealer's controller over Wi-Fi. It's built with React, TypeScript, Vite and Three.js (React Three Fiber).
+- **Deal or No Deal:** I'm building a football version of Deal or No Deal for game nights, played on one laptop. Two to five players build a starting XI over 11 rounds: each round hides 10 real footballers, rated by EA FC, in briefcases, and you open cases, take the banker's offers or say No Deal. A spinning wheel decides who picks the formation for everyone, and there are four modes: All Stars, Champions League, Premier League and Legends. It has a 3D studio, sound effects synthesised in the browser, keyboard controls, and a phone remote: scan a QR code and your phone becomes the dealer's controller over Wi-Fi. It's built with React, TypeScript, Vite and Three.js (React Three Fiber).
 - **Personal site:** a portfolio to show my projects and experience. It's live at [ryansaini.vercel.app](https://ryansaini.vercel.app).
 - Waterloo coursework in programming, algebra and calculus.
 
